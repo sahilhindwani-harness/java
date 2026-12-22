@@ -76,7 +76,7 @@ We prepared a few examples for common use-cases which are shown below:
   - [FluentExample](https://github.com/kubernetes-client/java/blob/master/examples/src/main/java/io/kubernetes/client/examples/FluentExample.java): 
   Construct arbitrary resource in a fluent builder style.
   - [YamlExample](https://github.com/kubernetes-client/java/blob/master/examples/src/main/java/io/kubernetes/client/examples/YamlExample.java): 
-  Suggested way to load or dump resource in Yaml.
+  Suggested way to load or dump resources in YAML.
 - __Streaming__:
   - [WatchExample](https://github.com/kubernetes-client/java/blob/master/examples/src/main/java/io/kubernetes/client/examples/WatchExample.java): 
   Subscribe watch events from certain resources, equal to `kubectl get <resource> -w`.
@@ -102,9 +102,9 @@ We prepared a few examples for common use-cases which are shown below:
   - ([6.0.0+](https://github.com/kubernetes-client/java/tree/client-java-parent-6.0.0)) [LeaderElectionExample](https://github.com/kubernetes-client/java/blob/master/examples/src/main/java/io/kubernetes/client/examples/LeaderElectionExample.java): 
   Leader election utilities to help implement HA controllers.
   - ([9.0.0+](https://github.com/kubernetes-client/java/tree/client-java-parent-9.0.0)) [SpringIntegrationControllerExample](https://github.com/kubernetes-client/java/blob/master/examples/src/main/java/io/kubernetes/client/examples/SpringControllerExample.java): 
-  Building a kubernetes controller based on spring framework's bean injection.
+  Building a Kubernetes controller based on the Spring framework's bean injection.
   - ([9.0.0+](https://github.com/kubernetes-client/java/tree/client-java-parent-9.0.0)) [GenericKubernetesClientExample](https://github.com/kubernetes-client/java/blob/master/extended/src/main/java/io/kubernetes/client/extended/generic/GenericKubernetesApi.java): 
-  Construct a generic client interface for any kubernetes types, including CRDs.
+  Construct a generic client interface for any Kubernetes types, including CRDs.
 
 
 __list all pods__:
