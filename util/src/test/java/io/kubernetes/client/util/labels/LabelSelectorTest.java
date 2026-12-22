@@ -106,6 +106,7 @@ public class LabelSelectorTest {
                 put("foo", "v2");
               }
             }));
+    assertTrue(labelSelector.apply(new HashMap<String, String>()));
     assertTrue(
         labelSelector.apply(
             new HashMap<String, String>() {
