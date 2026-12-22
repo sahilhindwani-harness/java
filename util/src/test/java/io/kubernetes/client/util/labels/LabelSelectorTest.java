@@ -187,6 +187,15 @@ public class LabelSelectorTest {
   }
 
   @Test
+  public void negativeMatchersShouldMatchMissingLabels() {
+    LabelSelector notEqualSelector = LabelSelector.and(notEqual("foo", "v1"));
+    LabelSelector notInSelector = LabelSelector.and(notIn("foo", "v1", "v2"));
+
+    assertTrue(notEqualSelector.apply(new HashMap<String, String>()));
+    assertTrue(notInSelector.apply(new HashMap<String, String>()));
+  }
+
+  @Test
   public void emptyLabelSelectorShouldWork() {
     LabelSelector labelSelector = LabelSelector.empty();
     assertTrue(
